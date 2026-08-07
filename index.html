@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Enrollment Form | JsonPowerDB</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <!-- JsonPowerDB Commons -->
+  <script src="https://login2explore.com/jpdb/resources/js/0.0.3/jpdb-commons.js"></script>
+</head>
+<body>
+  <div class="page-wrapper">
+    <header>
+      <div class="logo-area">
+        <span class="logo-icon">🎓</span>
+        <div>
+          <h1>Student Enrollment System</h1>
+          <p class="subtitle">Powered by JsonPowerDB</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="card">
+        <div class="card-header">
+          <h2>Student Enrollment Form</h2>
+          <span class="db-badge">SCHOOL-DB &rarr; STUDENT-TABLE</span>
+        </div>
+
+        <form id="enrollmentForm" novalidate>
+          <!-- Roll No -->
+          <div class="form-group">
+            <label for="rollNo">Roll No <span class="required">*</span></label>
+            <div class="input-wrapper">
+              <input type="text" id="rollNo" name="rollNo"
+                     placeholder="Enter Roll Number" autocomplete="off" />
+              <span class="field-icon">🔑</span>
+            </div>
+            <small class="hint">Primary Key — enter to look up or create a record</small>
+          </div>
+
+          <!-- Full Name -->
+          <div class="form-group">
+            <label for="fullName">Full Name <span class="required">*</span></label>
+            <div class="input-wrapper">
+              <input type="text" id="fullName" name="fullName"
+                     placeholder="Enter full name" disabled />
+              <span class="field-icon">👤</span>
+            </div>
+          </div>
+
+          <!-- Class -->
+          <div class="form-group">
+            <label for="className">Class <span class="required">*</span></label>
+            <div class="input-wrapper">
+              <input type="text" id="className" name="className"
+                     placeholder="e.g. 10-A" disabled />
+              <span class="field-icon">📚</span>
+            </div>
+          </div>
+
+          <!-- Birth Date -->
+          <div class="form-group">
+            <label for="birthDate">Birth Date <span class="required">*</span></label>
+            <div class="input-wrapper">
+              <input type="date" id="birthDate" name="birthDate" disabled />
+              <span class="field-icon">🎂</span>
+            </div>
+          </div>
+
+          <!-- Address -->
+          <div class="form-group">
+            <label for="address">Address <span class="required">*</span></label>
+            <div class="input-wrapper">
+              <input type="text" id="address" name="address"
+                     placeholder="Enter address" disabled />
+              <span class="field-icon">🏠</span>
+            </div>
+          </div>
+
+          <!-- Enrollment Date -->
+          <div class="form-group">
+            <label for="enrollmentDate">Enrollment Date <span class="required">*</span></label>
+            <div class="input-wrapper">
+              <input type="date" id="enrollmentDate" name="enrollmentDate" disabled />
+              <span class="field-icon">📅</span>
+            </div>
+          </div>
+
+          <!-- Buttons -->
+          <div class="btn-group">
+            <button type="button" id="saveBtn" class="btn btn-save" disabled>
+              💾 Save
+            </button>
+            <button type="button" id="updateBtn" class="btn btn-update" disabled>
+              ✏️ Update
+            </button>
+            <button type="button" id="resetBtn" class="btn btn-reset" disabled>
+              🔄 Reset
+            </button>
+          </div>
+        </form>
+
+        <!-- Status message -->
+        <div id="statusMsg" class="status-msg hidden"></div>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2024 Student Enrollment System &mdash; Built with JsonPowerDB &amp; Login2Xplore</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
